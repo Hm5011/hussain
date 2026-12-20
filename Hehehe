@@ -38,7 +38,7 @@ local Ids = {
     ["8593320509"]  = { Date = "2027/02/19 00:45:00", Protected = false, Cmds = false, Op = false, Premium = true },
     ["6096107762"]  = { Date = "2026/10/12 00:00:00", Protected = false, Cmds = false, Op = true, Premium = false },
     ["1773024222"]  = { Date = "2027/12/28 21:45:00", Protected = false, Cmds = false, Op = true, Premium = false },
-    ["10819314425"]   = { Date = "2026/01/06 00:00:00", Protected = false, Cmds = false, Op = false, Premium = true },
+    ["10819314425"]   = { Date = "2027/01/06 00:00:00", Protected = false, Cmds = false, Op = false, Premium = true },
     ["10875269066"] = { Date = "2027/04/02 00:00:00", Protected = false, Cmds = false, Op = true, Premium = false },
     ["34440148"] = { Date = "2026/11/14 00:00:00", Protected = false, Cmds = false, Op = false, Premium = true },
     ["8806166614"]  = { Date = "2027/12/09 10:00:00", Protected = false, Cmds = false, Op = false, Premium = true },
