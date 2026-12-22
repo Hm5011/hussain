@@ -75,7 +75,7 @@ local Ids = {
     ["5465610361"]  = { Date = "2026/09/10 00:00:00", Protected = false, Cmds = true, Op = false, Premium = false },
     ["5575554167"]  = { Date = "2026/09/10 00:00:00", Protected = false, Cmds = true, Op = false, Premium = false },
     ["1140139589"]  = { Date = "2026/12/13 00:00:00", Protected = false, Cmds = false, Op = false, Premium = true },
-    ["5699629172"]  = { Date = "2026/10/28 23:00:00", Protected = false, Cmds = false, Op = true, Premium = false },
+    ["3496319946"]  = { Date = "2027/01/06 23:00:00", Protected = false, Cmds = true, Op = false, Premium = false },
     ["5488554550"]  = { Date = "2026/12/18 23:00:00", Protected = false, Cmds = false, Op = false, Premium = true },
 }
 
